@@ -51,7 +51,8 @@ Introduction
     - Physics-based model
     - RNN 
 
-Methods 
+Methods
+ 
 A. Hardware and Data Acquisition Setup 
 
 
