@@ -52,7 +52,21 @@ Introduction
     - RNN 
 
 Methods
- 
+
 A. Hardware and Data Acquisition Setup 
+- Ground truth: known correct value to compare your work to
+- 1kHz (kilohertz): 1000 times per second 
+- Patient side manipulator: the robotic arm that mimics the movements of the user (surgeon)
+- Used a dVRK (da Vinci Research Kit) with a right had only controller with its corresponding PSM, using cadiere forceps as its tool
+    - the PSM was positioned on a rail and able to translate horizontally
+    - Robot state info: 200Hz and kinematic features Cartesian position, world orientation as a quarternion, velocity, angular velocity in end effector frame, joint position, joint velocity, and desired joint position 
+- Cartesian: describing something in x, y, z coordinates 
+- Velocity: speed in a certain direction 
+- Quarternion: 4 numbers describing an object's orientation (describes which way its facing and its rotation in a 3D space)
+- Studied generalizability:
+    - Unseen material -> Dragon skin 10 
+    - Unseen tool -> Maryland bipolar forceps
+
+B. Data Collection
 
 
